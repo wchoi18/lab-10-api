@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+Chalice created a new Lambda function called book-analyzer-dev to handle HTTP requests from API Gateway. The original function, book-analyzer-dev-analyze_new_book, is triggered by S3 uploads to analyze new books, while the new function retrieves existing book data from MongoDB and returns it to the user. Chalice created separate functions because they handle different types of events and perform different tasks.
